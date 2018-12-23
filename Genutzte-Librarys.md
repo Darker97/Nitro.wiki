@@ -9,3 +9,4 @@ Genutzt wurden:
 * pod 'Alamofire'
 * pod 'Kanna'
 * pod 'SwiftScanner'
+* pod 'Erik'
