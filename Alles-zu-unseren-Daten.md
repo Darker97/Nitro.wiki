@@ -33,3 +33,8 @@ Beispiel:
 ***
 ## Scrapper
 Manche Daten müssen wir aber auch aus dem Netz laden. Dafür benutzen wir einen Web-Scrapper.
+Der Scraper lädt die entsprechende Website per Webkit. Haben wir die entsprechende Seite geladen, so laden wir den html Code aus der View, um diesen dann per Scanner zu durchsuchen. Die entsprechenden Views liegen versteckt und nicht ansprechbar hinter den Views.
+
+***
+## RSS-Feed Reader
+Für unsere News hat die HS freundlicherweise RSS-Feeds bereit gestellt. Diese können wir nutzen.
